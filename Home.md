@@ -1,1 +1,1 @@
-Welcome to the xv6-public wiki!
+This wiki is a work in progress
