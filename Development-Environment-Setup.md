@@ -1,0 +1,30 @@
+# Disclaimer
+During the preparation of this workshop I've worked with **Ubuntu 16.04.1 LTS 64bit** as a virtual machine.
+in general this could also work on mac or any other linux distribution, feel free to consult with the mit [instruction page](https://pdos.csail.mit.edu/6.828/2014/tools.html) to do something else
+
+# Requirements
+* 2 cpus
+* at least 2 GB of ram in order to have enough ram for the qemu vm
+
+# Installation
+```
+sudo apt-get install -y build-essential gdb gcc-multilib qemu git
+cd ~/
+git clone https://github.com/ranl/xv6-public
+```
+
+# Sanity check
+### validate that the tool chain is installed properly
+```
+$ objdump -i | grep -A 2 elf32-i386
+elf32-i386
+ (header little endian, data little endian)
+  i386
+
+$ gcc -m32 -print-libgcc-file-name
+/usr/lib/gcc/x86_64-linux-gnu/<VERSION>/32/libgcc.a
+```
+### make the kernel and launch the qemu emulator
+```
+make qemu
+```
