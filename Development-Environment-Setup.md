@@ -1,6 +1,6 @@
 # Disclaimer
 During the preparation of this workshop I've worked with **Ubuntu 16.04.1 LTS 64bit** as a virtual machine.
-in general this could also work on mac or any other linux distribution, feel free to consult with the mit [instruction page](https://pdos.csail.mit.edu/6.828/2014/tools.html) to do something else
+in general this could also work on mac or any other linux distribution, feel free to consult with the [mit instruction page](https://pdos.csail.mit.edu/6.828/2014/tools.html) to take on the adventure.
 
 # Requirements
 * 2 cpus
