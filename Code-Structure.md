@@ -29,14 +29,19 @@ These are user-mode application which are being compiled into the filesystem of 
 # System Calls
 * [exec.c](https://github.com/ranl/xv6-public/blob/master/exec.c) - the `exec()` syscall
 
-# Files & File System
-## Files
+# Files
 * [file.c](https://github.com/ranl/xv6-public/blob/master/file.c) - file descriptors table and read/write implementations
 * [file.h](https://github.com/ranl/xv6-public/blob/master/file.h) - file descriptors table structs
 * [fcntl.h](https://github.com/ranl/xv6-public/blob/master/fcntl.h) - files permission macros
-## Blocks
+
+# File System
+* [fs.h](https://github.com/ranl/xv6-public/blob/master/fs.h) - file system related macros
+* [fs.c](https://github.com/ranl/xv6-public/blob/master/fs.c) - file system implementation
+
+# Disk Operations
 * [bio.c](https://github.com/ranl/xv6-public/blob/master/bio.c) - disk block cache
 * [buf.h](https://github.com/ranl/xv6-public/blob/master/buf.h) - block cache structs
+* [ide.c](https://github.com/ranl/xv6-public/blob/master/ide.c) - IDE driver
 
 # Boot
 ## Early stage boot
@@ -45,6 +50,7 @@ These are user-mode application which are being compiled into the filesystem of 
 ## Rest of the boot process
 * [entry.S](https://github.com/ranl/xv6-public/blob/master/entry.S) - the kernel entry point initial paging settings and jump to `main()`
 * [entryother.S](https://github.com/ranl/xv6-public/blob/master/entryother.S) - entry point for all the non-boot CPUs
+* [initcode.S](https://github.com/ranl/xv6-public/blob/master/initcode.S) - the kernel code which calls `exec()` to the first process (init)
 
 # Misc
 * [console.c](https://github.com/ranl/xv6-public/blob/master/console.c) - user console
