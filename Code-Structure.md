@@ -29,13 +29,14 @@ These are user-mode application which are being compiled into the filesystem of 
 # System Calls
 * [exec.c](https://github.com/ranl/xv6-public/blob/master/exec.c) - the `exec()` syscall
 
-
 # Files & File System
-* [bio.c](https://github.com/ranl/xv6-public/blob/master/bio.c) - disk block cache
-* [buf.h](https://github.com/ranl/xv6-public/blob/master/buf.h) - block cache structs
-* [fcntl.h](https://github.com/ranl/xv6-public/blob/master/fcntl.h) - files permission macros
+## Files
 * [file.c](https://github.com/ranl/xv6-public/blob/master/file.c) - file descriptors table and read/write implementations
 * [file.h](https://github.com/ranl/xv6-public/blob/master/file.h) - file descriptors table structs
+* [fcntl.h](https://github.com/ranl/xv6-public/blob/master/fcntl.h) - files permission macros
+## Blocks
+* [bio.c](https://github.com/ranl/xv6-public/blob/master/bio.c) - disk block cache
+* [buf.h](https://github.com/ranl/xv6-public/blob/master/buf.h) - block cache structs
 
 # Boot
 ## Early stage boot
