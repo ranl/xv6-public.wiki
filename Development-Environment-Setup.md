@@ -26,5 +26,7 @@ $ gcc -m32 -print-libgcc-file-name
 ```
 ### make the kernel and launch the qemu emulator
 ```
-make qemu
+make qemu-nox
+# while in the qemu emulator you can exit by hitting <control a+x>
+# if we would like qemu running you can do so using the `make qemu` target
 ```
