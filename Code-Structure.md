@@ -34,17 +34,14 @@ These are user-mode application which are being compiled into the filesystem of 
 * [exec.c](https://github.com/ranl/xv6-public/blob/master/exec.c) - the `exec()` syscall
 
 # Files
-* [file.c](https://github.com/ranl/xv6-public/blob/master/file.c) - file descriptors table and read/write implementations
-* [file.h](https://github.com/ranl/xv6-public/blob/master/file.h) - file descriptors table structs
+* [file.c](https://github.com/ranl/xv6-public/blob/master/file.c) / [file.h](https://github.com/ranl/xv6-public/blob/master/file.h)- file descriptors table and read/write implementations
 * [fcntl.h](https://github.com/ranl/xv6-public/blob/master/fcntl.h) - files permission macros
 
 # File System
-* [fs.h](https://github.com/ranl/xv6-public/blob/master/fs.h) - file system related macros
-* [fs.c](https://github.com/ranl/xv6-public/blob/master/fs.c) - file system implementation
+* [fs.c](https://github.com/ranl/xv6-public/blob/master/fs.c) / [fs.h](https://github.com/ranl/xv6-public/blob/master/fs.h) - file system implementation
 
 # Disk Operations
-* [bio.c](https://github.com/ranl/xv6-public/blob/master/bio.c) - disk block cache
-* [buf.h](https://github.com/ranl/xv6-public/blob/master/buf.h) - block cache structs
+* [bio.c](https://github.com/ranl/xv6-public/blob/master/bio.c) / [buf.h](https://github.com/ranl/xv6-public/blob/master/buf.h) - disk block cache
 * [ide.c](https://github.com/ranl/xv6-public/blob/master/ide.c) - IDE driver
 
 # Boot
