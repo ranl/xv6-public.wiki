@@ -25,6 +25,10 @@ These are user-mode application which are being compiled into the filesystem of 
 * [asm.h](https://github.com/ranl/xv6-public/blob/master/asm.h) - assembler macros to create x86 segments
 
 # Virtual Memory
+* [kalloc.c](https://github.com/ranl/xv6-public/blob/master/kalloc.c) - physical memory allocator
+
+# Interrupts
+* [ioapic.c](https://github.com/ranl/xv6-public/blob/master/ioapic.c) - I/O Advanced Programmable Interrupt Controller implementation
 
 # System Calls
 * [exec.c](https://github.com/ranl/xv6-public/blob/master/exec.c) - the `exec()` syscall
@@ -54,17 +58,19 @@ These are user-mode application which are being compiled into the filesystem of 
 
 # Misc
 * [console.c](https://github.com/ranl/xv6-public/blob/master/console.c) - user console
-* [date.h](https://github.com/ranl/xv6-public/blob/master/date.h) - TBD
+* [kbd.c](https://github.com/ranl/xv6-public/blob/master/kbd.c) / [kbd.h](https://github.com/ranl/xv6-public/blob/master/kbd.h) - keyboard driver
 * [defs.h](https://github.com/ranl/xv6-public/blob/master/defs.h) - all public functions definitions
 * [elf.h](https://github.com/ranl/xv6-public/blob/master/elf.h) - [ELF](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) structs
 
+# TBD - not sure / haven't used them yet
+* [date.h](https://github.com/ranl/xv6-public/blob/master/date.h)
 
 
 
 
 
 
-* [](https://github.com/ranl/xv6-public/blob/master/)
+
 * [](https://github.com/ranl/xv6-public/blob/master/)
 * [](https://github.com/ranl/xv6-public/blob/master/)
 * [](https://github.com/ranl/xv6-public/blob/master/)
