@@ -21,27 +21,42 @@ These are user-mode application which are being compiled into the filesystem of 
 * [wc](https://github.com/ranl/xv6-public/blob/master/wc.c)
 * [zombie](https://github.com/ranl/xv6-public/blob/master/zombie.c)
 
-# System Calls
+# Segmentation
 * [asm.h](https://github.com/ranl/xv6-public/blob/master/asm.h) - assembler macros to create x86 segments
 
-# File System
+# Virtual Memory
+
+# System Calls
+* [exec.c](https://github.com/ranl/xv6-public/blob/master/exec.c) - the `exec()` syscall
+
+
+# Files & File System
 * [bio.c](https://github.com/ranl/xv6-public/blob/master/bio.c) - disk block cache
+* [buf.h](https://github.com/ranl/xv6-public/blob/master/buf.h) - block cache structs
+* [fcntl.h](https://github.com/ranl/xv6-public/blob/master/fcntl.h) - files permission macros
+* [file.c](https://github.com/ranl/xv6-public/blob/master/file.c) - file descriptors table and read/write implementations
+* [file.h](https://github.com/ranl/xv6-public/blob/master/file.h) - file descriptors table structs
 
 # Boot
-* [bootasm.S](https://github.com/ranl/xv6-public/blob/master/bootasm.S) - 
+## Early stage boot
+* [bootasm.S](https://github.com/ranl/xv6-public/blob/master/bootasm.S) - set 32bit mode and jump to C code
+* [bootmain.c](https://github.com/ranl/xv6-public/blob/master/bootmain.c) - load the kernel from disk into memory and jump there
+## Rest of the boot process
+* [entry.S](https://github.com/ranl/xv6-public/blob/master/entry.S) - the kernel entry point initial paging settings and jump to `main()`
+* [entryother.S](https://github.com/ranl/xv6-public/blob/master/entryother.S) - entry point for all the non-boot CPUs
+
+# Misc
+* [console.c](https://github.com/ranl/xv6-public/blob/master/console.c) - user console
+* [date.h](https://github.com/ranl/xv6-public/blob/master/date.h) - TBD
+* [defs.h](https://github.com/ranl/xv6-public/blob/master/defs.h) - all public functions definitions
+* [elf.h](https://github.com/ranl/xv6-public/blob/master/elf.h) - [ELF](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) structs
 
 
 
 
-* [](https://github.com/ranl/xv6-public/blob/master/)
-* [](https://github.com/ranl/xv6-public/blob/master/)
-* [](https://github.com/ranl/xv6-public/blob/master/)
-* [](https://github.com/ranl/xv6-public/blob/master/)
-* [](https://github.com/ranl/xv6-public/blob/master/)
-* [](https://github.com/ranl/xv6-public/blob/master/)
-* [](https://github.com/ranl/xv6-public/blob/master/)
-* [](https://github.com/ranl/xv6-public/blob/master/)
-* [](https://github.com/ranl/xv6-public/blob/master/)
+
+
+
 * [](https://github.com/ranl/xv6-public/blob/master/)
 * [](https://github.com/ranl/xv6-public/blob/master/)
 * [](https://github.com/ranl/xv6-public/blob/master/)
