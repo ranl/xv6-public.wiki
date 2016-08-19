@@ -1,6 +1,7 @@
 # Utils
 Miscellaneous utilities and files for compilation and development 
 * [Makefile](https://github.com/ranl/xv6-public/blob/master/Makefile) - the Makefile of the kernel, usermode programs & filesystem image
+* [kernel.ld](https://github.com/ranl/xv6-public/blob/master/kernel.ld) - the kernel's linker configuration
 * [vectors.pl](https://github.com/ranl/xv6-public/blob/master/vectors.pl) - used in the Makefile in order to generate the IDT
 
 # User Programs
@@ -29,6 +30,7 @@ These are user-mode application which are being compiled into the filesystem of 
 
 # Interrupts
 * [ioapic.c](https://github.com/ranl/xv6-public/blob/master/ioapic.c) - I/O Advanced Programmable Interrupt Controller implementation
+* [lapic.c](https://github.com/ranl/xv6-public/blob/master/ioapic.c) - non-I/O interrupts handling
 
 # System Calls
 * [exec.c](https://github.com/ranl/xv6-public/blob/master/exec.c) - the `exec()` syscall
@@ -42,6 +44,7 @@ These are user-mode application which are being compiled into the filesystem of 
 
 # Disk Operations
 * [bio.c](https://github.com/ranl/xv6-public/blob/master/bio.c) / [buf.h](https://github.com/ranl/xv6-public/blob/master/buf.h) - disk block cache
+* [log.c](https://github.com/ranl/xv6-public/blob/master/log.c) - disk log (journaling) implementation 
 * [ide.c](https://github.com/ranl/xv6-public/blob/master/ide.c) - IDE driver
 
 # Boot
@@ -51,6 +54,7 @@ These are user-mode application which are being compiled into the filesystem of 
 ## Rest of the boot process
 * [entry.S](https://github.com/ranl/xv6-public/blob/master/entry.S) - the kernel entry point initial paging settings and jump to `main()`
 * [entryother.S](https://github.com/ranl/xv6-public/blob/master/entryother.S) - entry point for all the non-boot CPUs
+* [main.c](https://github.com/ranl/xv6-public/blob/master/main.c) - the first kernel `main()` function
 * [initcode.S](https://github.com/ranl/xv6-public/blob/master/initcode.S) - the kernel code which calls `exec()` to the first process (init)
 
 # Misc
