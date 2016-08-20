@@ -48,9 +48,11 @@ These are user-mode application which are being compiled into the filesystem of 
 * [ide.c](https://github.com/ranl/xv6-public/blob/master/ide.c) - IDE driver
 
 # Boot
+
 ## Early stage boot
 * [bootasm.S](https://github.com/ranl/xv6-public/blob/master/bootasm.S) - set 32bit mode and jump to C code
 * [bootmain.c](https://github.com/ranl/xv6-public/blob/master/bootmain.c) - load the kernel from disk into memory and jump there
+
 ## Rest of the boot process
 * [entry.S](https://github.com/ranl/xv6-public/blob/master/entry.S) - the kernel entry point initial paging settings and jump to `main()`
 * [entryother.S](https://github.com/ranl/xv6-public/blob/master/entryother.S) - entry point for all the non-boot CPUs
