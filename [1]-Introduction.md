@@ -3,7 +3,6 @@ In this session we will go over the xv6 development environment:
 * setup the development environment
 * get familiar with the code-base
 * compile and run the xv6 kernel
-* write our first hello world code in the kernel
 
 ## 1. Development environment setup
 Before we begin something we should have a proper environment, follow [these instructions](Development-Environment-Setup) in order to get your environment ready
