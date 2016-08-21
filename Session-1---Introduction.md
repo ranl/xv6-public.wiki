@@ -8,10 +8,16 @@ In this session we will go over the xv6 development environment:
 ## 1. Development environment setup
 Before we begin something we should have a proper environment, follow [these instructions](Development-Environment-Setup) in order to get your environment ready
 
-## 2. Compile and run the kernel
-xv6 uses a good old `Makefile` in order to manage the build process. and we will use the [qemu](http://wiki.qemu.org/Main_Page) emulator in order to run it.
+## 2. Understanding the Makefile
+xv6 uses a good old `Makefile` in order to manage the build process. the Makefile job is to build:
 
-## 2. Get familiar with the code
+1. the [xv6 user-mode applications](https://github.com/ranl/xv6-public/blob/master/Makefile#L137-L142)
+1. the [kernel](https://github.com/ranl/xv6-public/blob/master/Makefile#L114)
+1. the [filesystem](https://github.com/ranl/xv6-public/blob/master/Makefile#L176-L177)
+1. the [bootblock](https://github.com/ranl/xv6-public/blob/master/Makefile#L94-L100)
+1. the [xv6 image](https://github.com/ranl/xv6-public/blob/master/Makefile#L84) which contains all the above
+
+## 3. Get familiar with the code
 Under this repository with have in general 3 types of files:
 
 1. [Utils](Code-Structure#utils) - misc utilities we use in compile and build time of the kernel and the filesystem
