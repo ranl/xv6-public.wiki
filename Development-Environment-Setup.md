@@ -8,9 +8,15 @@ in general this could also work on mac or any other linux distribution, feel fre
 
 # Installation
 ```
+# install tools
 sudo apt-get install -y build-essential gdb gcc-multilib qemu git
+# clone the repo
 cd ~/
 git clone https://github.com/ranl/xv6-public
+cd xv6-public
+# setup gdb configuration
+gdb_config="add-auto-load-safe-path $(realpath .gdbinit)"
+if ! grep -q "^${gdb_config}" ~/.gdbinit ; then echo ${gdb_config} >> ~/.gdbinit ; fi
 ```
 
 # Sanity check
