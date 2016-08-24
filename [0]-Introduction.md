@@ -20,7 +20,17 @@ in addition the Makefile provides [targets](https://github.com/ranl/xv6-public/b
 
 for more info you can see the [mit docs](https://pdos.csail.mit.edu/6.828/2014/labguide.html) or just look at the code =)
 
-## 3. Get familiar with the code
+## 3. Helpful build output
+Notice that (almost) for each target in the Makefile we produce the following:
+
+1. `.o` file - which is the pre-linked file
+1. `.asm` - contains the actual `C` code of the binary with an additional annotations of assembly code
+1. `.sym` - contains the symbol table of the binary
+1. `.d` - the target dependencies from the Makefile
+
+While now this might look not important, it could be very helpful in the future so keep it in mind.
+
+## 4. Get familiar with the code
 Under this repository with have in general 3 types of files:
 
 1. [Utils](Code-Structure#utils) - misc utilities we use in compile and build time of the kernel and the filesystem
