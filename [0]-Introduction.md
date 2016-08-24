@@ -23,7 +23,7 @@ for more info you can see the [mit docs](https://pdos.csail.mit.edu/6.828/2014/l
 ## 3. Helpful build output
 Notice that (almost) for each target in the Makefile we produce the following:
 
-1. `.o` file - which is the pre-linked file
+1. `.o` - is the compiled pre-linked file
 1. `.asm` - contains the actual `C` code of the binary with an additional annotations of assembly code
 1. `.sym` - contains the symbol table of the binary
 1. `.d` - the target dependencies from the Makefile
