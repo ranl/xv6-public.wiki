@@ -16,7 +16,9 @@ xv6 uses a good old `Makefile` in order to manage the build process. the Makefil
 1. the [bootblock](https://github.com/ranl/xv6-public/blob/master/Makefile#L94-L100)
 1. the [xv6 image](https://github.com/ranl/xv6-public/blob/master/Makefile#L84) which contains all the above
 
-and also provide [targets](https://github.com/ranl/xv6-public/blob/master/Makefile#L215-L233) to run xv6 using the [qmeu](http://wiki.qemu.org/Main_Page) emulator
+in addition the Makefile provides [targets](https://github.com/ranl/xv6-public/blob/master/Makefile#L215-L233) to run xv6 using the [qmeu](http://wiki.qemu.org/Main_Page) emulator.
+
+for more info you can see the [mit docs](https://pdos.csail.mit.edu/6.828/2014/labguide.html) or just look at the code =)
 
 ## 3. Get familiar with the code
 Under this repository with have in general 3 types of files:
