@@ -24,9 +24,14 @@ when the user ask for a syscall it actually request it's identifier, then the ke
 1. allocate a new identifier to `sys_hello_world`
 1. add the mapping in the syscall mapping table
 
-## 3. aa
+## 3. implement the syscall in user-mode
+until now we worked on the kernel side of things, now let's provide the `hello_world()` function to the user so it could actually use it. in order to to that let's clean our repo from the build output by running `make clean` first and then try to see how `fork` is implemented and do the same for `hello_world`
 
-
+1. compile the `ls` user-mode application by running `make clean && make _ls`
+1. now we can look at the `ls` assembly code by looking at the `ls.asm` file
+1. in `ls.asm` look for the `fork` syscall and look at it's implementation and try to answer the following questions:
+  1. what/where is the implementation of `fork` in C ?
+  1. what/where is the implementation of `fork` in assembly ?
 
 ### Important files
 * [user.h](https://github.com/ranl/xv6-public/blob/master/user.h) - user-mode functions definitions (syscalls & libraries)
