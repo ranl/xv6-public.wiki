@@ -1,3 +1,10 @@
+# Requirements
+In order to do this workshop you will need to:
+
+1. have a basic understanding in [C](http://www.tutorialspoint.com/cprogramming/)
+1. have a basic understanding in [At&t x86 assembly](https://en.wikibooks.org/wiki/X86_Assembly/GAS_Syntax) (the code is extremely trivial so don't be scared)
+1. a cup of coffee / beer / whisky ;)
+
 # What we will go over ?
 In this session we will go over the xv6 development environment:
 * setup the development environment
