@@ -1,10 +1,10 @@
 # Disclaimer
-During the preparation of this workshop I've worked with **Ubuntu 16.04.1 LTS 64bit** as a virtual machine.
+During the preparation of this workshop I've worked with [Ubuntu 16.04.1 LTS 64bit](http://releases.ubuntu.com/16.04/ubuntu-16.04.1-desktop-amd64.iso) as a virtual machine.
 in general this could also work on mac or any other linux distribution, feel free to consult with the [mit instruction page](https://pdos.csail.mit.edu/6.828/2014/tools.html) to take on the adventure.
 
 # Requirements
 * 2 cpus
-* at least 2 GB of ram in order to have enough ram for the qemu vm
+* at least 2 GB of ram in order to have enough ram for the qemu virtual machine
 
 # Installation
 ```
@@ -34,7 +34,8 @@ $ gcc -m32 -print-libgcc-file-name
 ```
 make qemu-nox
 # while in the qemu emulator you can exit by hitting <control a+x>
-# if we would like qemu running you can do so using the `make qemu` target
+# if we would like qemu running in a seperate window,
+# you can do so by using the `make qemu` target
 ```
 ### run xv6 with gdb
 ```

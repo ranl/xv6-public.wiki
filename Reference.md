@@ -4,3 +4,8 @@
 * How to use the `Makefile` - https://pdos.csail.mit.edu/6.828/2014/labguide.html
 * MIT reading references - https://pdos.csail.mit.edu/6.828/2014/reference.html
 * GDB documentation - https://sourceware.org/gdb/onlinedocs/gdb
+* At&t assembly
+  * https://en.wikibooks.org/wiki/X86_Assembly/GAS_Syntax
+  * http://flint.cs.yale.edu/cs421/papers/x86-asm/asm.html
+* Makfile automatic variables - https://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html
+* Qemu - http://wiki.qemu.org/Main_Page

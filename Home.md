@@ -1,1 +1,3 @@
-This wiki is a work in progress
+This is a POC of an Operating System Workshop.
+
+[[Work_In_Progress.png|alt=octocat]]

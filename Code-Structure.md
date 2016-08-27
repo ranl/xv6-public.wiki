@@ -100,9 +100,3 @@ user-mode application which are being compiled into the filesystem of the xv6 sy
 * [param.h](https://github.com/ranl/xv6-public/blob/master/param.h) - limits for the kernel structures
 * [string.c](https://github.com/ranl/xv6-public/blob/master/string.c) - string manipulation functions for the kernel
 * [types.h](https://github.com/ranl/xv6-public/blob/master/types.h) - misc `typedef`s for the user & kernel
-
-## TBD - not sure / haven't used them yet
-* [date.h](https://github.com/ranl/xv6-public/blob/master/date.h)
-* [picirq.c](https://github.com/ranl/xv6-public/blob/master/picirq.c)
-* [timer.c](https://github.com/ranl/xv6-public/blob/master/timer.c)
-* [uart.c](https://github.com/ranl/xv6-public/blob/master/uart.c)
