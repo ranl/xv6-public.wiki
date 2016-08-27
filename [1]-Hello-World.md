@@ -42,6 +42,7 @@ now that the syscall is available to the user let's use it by writing our own li
 ***
 
 #### Bonus Points & Questions
+1. did you get a strange message from the kernel after executing the `hello_world` app ? why is that ? can you fix it ?
 1. are the xv6 syscalls are statically or dynamically linked into the user-mode apps ?
 1. what are the purpose of the [syscall user-mode definition file](https://github.com/ranl/xv6-public/blob/master/user.h) ? can we manage without it ?
 1. look at the [`kill()`](https://github.com/ranl/xv6-public/blob/master/user.h#L12) syscall, how are we passing the `pid` argument from the user to the kernel ?
