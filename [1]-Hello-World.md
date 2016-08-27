@@ -6,9 +6,6 @@ Every workshop should have an "hello world" of it's own. in our case we will goi
 1. add the user-mode app into the Makefile and into the filesystem
 1. run the app within the xv6 shell
 
-# Syscalls in a nutshell
-TBD
-
 # How to add a new system call
 ## 1. implement the syscall in the kernel
 
@@ -42,12 +39,14 @@ now that the syscall is available to the user let's use it by writing our own li
 1. add the new app into the Makefile
 1. run xv6 and test your app
 
-### Bonus Points & Questions
+***
+
+#### Bonus Points & Questions
 1. are the xv6 syscalls are statically or dynamically linked into the user-mode apps ?
 1. what are the purpose of the [syscall user-mode definition file](https://github.com/ranl/xv6-public/blob/master/user.h) ? can we manage without it ?
 1. look at the [`kill()`](https://github.com/ranl/xv6-public/blob/master/user.h#L12) syscall, how are we passing the `pid` argument from the user to the kernel ?
 
-### Important files
+#### Important files
 * [user.h](https://github.com/ranl/xv6-public/blob/master/user.h) - user-mode functions definitions (syscalls & libraries)
 * [usys.S](https://github.com/ranl/xv6-public/blob/master/usys.S) - system calls implementation in user-mode
 * [syscall.h](https://github.com/ranl/xv6-public/blob/master/syscall.h) - system calls numbers
