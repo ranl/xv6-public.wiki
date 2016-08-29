@@ -10,3 +10,4 @@
   * [inline assembly](http://www.ibm.com/developerworks/linux/library/l-ia/index.html)
 * Makfile automatic variables - https://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html
 * Qemu - http://wiki.qemu.org/Main_Page
+* ELF - https://en.wikipedia.org/wiki/Executable_and_Linkable_Format
