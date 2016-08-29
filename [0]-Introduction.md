@@ -21,7 +21,7 @@ xv6 uses a good old `Makefile` in order to manage the build process. if it's bee
 1. the [kernel](https://github.com/ranl/xv6-public/blob/master/Makefile#L114)
 1. the [filesystem](https://github.com/ranl/xv6-public/blob/master/Makefile#L176-L177)
 1. the [bootblock](https://github.com/ranl/xv6-public/blob/master/Makefile#L94-L100)
-1. the [xv6 image](https://github.com/ranl/xv6-public/blob/master/Makefile#L84) which contains all the above
+1. the [xv6 image](https://github.com/ranl/xv6-public/blob/master/Makefile#L84) which contains the kernel + bootblock
 
 in addition the Makefile provides [targets](https://github.com/ranl/xv6-public/blob/master/Makefile#L215-L233) to run xv6 using the [qemu](http://wiki.qemu.org/Main_Page) emulator.
 
