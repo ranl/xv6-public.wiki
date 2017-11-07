@@ -1,3 +1,10 @@
+# Important files
+* [user.h](https://github.com/ranl/xv6-public/blob/master/user.h) - user-mode functions definitions (syscalls & libraries)
+* [usys.S](https://github.com/ranl/xv6-public/blob/master/usys.S) - system calls implementation in user-mode
+* [syscall.h](https://github.com/ranl/xv6-public/blob/master/syscall.h) - system calls numbers
+* [syscall.c](https://github.com/ranl/xv6-public/blob/master/syscall.c) - system calls table & helper functions
+* [sysproc.c](https://github.com/ranl/xv6-public/blob/master/sysproc.c) - processes-related syscalls
+
 # How to add a new system call
 ## 1. implement the syscall in the kernel
 
@@ -30,18 +37,3 @@ now that the syscall is available to the user let's use it by writing our own li
 1. create a trivial `main()` function that uses `hello_world()` (look at the other [user-mode apps](Code-Structure#user-mode) to get all the `include`s properly)
 1. add the new app into the Makefile
 1. run xv6 and test your app
-
-***
-
-#### Bonus Points & Questions
-1. did you get a strange message from the kernel after executing the `hello_world` app ? why is that ? can you fix it ?
-1. are the xv6 syscalls are statically or dynamically linked into the user-mode apps ?
-1. what are the purpose of the [syscall user-mode definition file](https://github.com/ranl/xv6-public/blob/master/user.h) ? can we manage without it ?
-1. look at the [`kill()`](https://github.com/ranl/xv6-public/blob/master/user.h#L12) syscall, how are we passing the `pid` argument from the user to the kernel ?
-
-#### Important files
-* [user.h](https://github.com/ranl/xv6-public/blob/master/user.h) - user-mode functions definitions (syscalls & libraries)
-* [usys.S](https://github.com/ranl/xv6-public/blob/master/usys.S) - system calls implementation in user-mode
-* [syscall.h](https://github.com/ranl/xv6-public/blob/master/syscall.h) - system calls numbers
-* [syscall.c](https://github.com/ranl/xv6-public/blob/master/syscall.c) - system calls table & helper functions
-* [sysproc.c](https://github.com/ranl/xv6-public/blob/master/sysproc.c) - processes-related syscalls
