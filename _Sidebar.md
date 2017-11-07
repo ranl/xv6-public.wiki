@@ -10,4 +10,4 @@
 
 
 
-[Reference](https://github.com/ranl/xv6-public/wiki/Reference)
+[References](https://github.com/ranl/xv6-public/wiki/Reference)
