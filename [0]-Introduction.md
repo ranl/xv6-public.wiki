@@ -17,7 +17,7 @@ Before we begin something we should have a proper environment, follow [these ins
 ## 2. Understanding the Makefile
 xv6 uses a good old `Makefile` in order to manage the build process. if it's been a while since you've looked at a Makefile see [this link](https://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html) to get some help. specifically look at `$@`, `$^` and `$*`. the Makefile job is to build:
 
-1. the [xv6 user-mode applications](https://github.com/ranl/xv6-public/blob/master/Makefile#L137-L142)
+1. the [xv6 user-mode applications](https://github.com/ranl/xv6-public/blob/master/Makefile#L159-L174)
 1. the [kernel](https://github.com/ranl/xv6-public/blob/master/Makefile#L114)
 1. the [filesystem](https://github.com/ranl/xv6-public/blob/master/Makefile#L176-L177)
 1. the [bootblock](https://github.com/ranl/xv6-public/blob/master/Makefile#L94-L100)
