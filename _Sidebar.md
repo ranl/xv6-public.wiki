@@ -4,7 +4,7 @@
 1. [The Codebase](https://github.com/ranl/xv6-public/wiki/Code-Structure)
 1. [User Program](https://github.com/ranl/xv6-public/wiki/User-Program) - TBD
 1. [Hello World](https://github.com/ranl/xv6-public/wiki/Hello-World)
-1. Bugs & Questions
+1. [Bugs And Questions](https://github.com/ranl/xv6-public/wiki/Bugs-And-Questions)
 1. System Calls In Modern Linux
 
 
