@@ -1,4 +1,3 @@
-1. [Introduction](https://github.com/ranl/xv6-public/wiki/Introduction)
 1. [Play Around](https://github.com/ranl/xv6-public/wiki/Compile,-Run-and-Play-Around)
 1. [The Makefile](https://github.com/ranl/xv6-public/wiki/The-Makefile)
 1. [Helpful Build Output](https://github.com/ranl/xv6-public/wiki/Helpful-Build-Output)
