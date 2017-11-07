@@ -5,6 +5,7 @@
 1. [User Program](https://github.com/ranl/xv6-public/wiki/User-Program) - TBD
 1. [Hello World](https://github.com/ranl/xv6-public/wiki/Hello-World) - TBD
 1. [Bugs And Questions](https://github.com/ranl/xv6-public/wiki/Bugs-And-Questions)
+1. [Adding Arguments](https://github.com/ranl/xv6-public/wiki/Adding-Arguments)
 1. System Calls In Modern Linux
 
 
