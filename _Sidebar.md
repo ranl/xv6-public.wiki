@@ -2,6 +2,10 @@
 1. [The Makefile](https://github.com/ranl/xv6-public/wiki/The-Makefile)
 1. [Helpful Build Output](https://github.com/ranl/xv6-public/wiki/Helpful-Build-Output)
 1. [The Codebase](https://github.com/ranl/xv6-public/wiki/Code-Structure)
+1. [User Program](https://github.com/ranl/xv6-public/wiki/User-Program)
 
-[Hello World](https://github.com/ranl/xv6-public/wiki/Hello-World)
-[References](https://github.com/ranl/xv6-public/wiki/Reference)
+
+
+https://github.com/ranl/xv6-public/wiki/Hello-World
+
+https://github.com/ranl/xv6-public/wiki/Reference
