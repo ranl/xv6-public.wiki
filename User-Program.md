@@ -21,22 +21,22 @@ main(int argc, char *argv[])
 EOF
 ```
 
-Add the new application to the `Makefile` (If you are not sure how to do this try to grep for `cat` and see how it's defined)
+Add the new application to the `Makefile` (If you are not sure how to do this try to grep for `cat` and see how it's defined).
 
-run `make` to see if you get any compilation errors
+Run `make` to see if you get any compilation errors.
 
-### 2. print hello world
+### 2. Print hello world
 
 Use [printf](https://www.tutorialspoint.com/c_standard_library/c_function_printf.htm) in order to print the `hello wolrd` string. (do not include `<stdio.h>`, this will not work...)
 
-### 3. run it
+### 3. Run it
 
 Compile and run xv6 by executing `make qemu-nox` and test your hello_world program
 
-### 4. bonus questions
+### 4. Nonus questions
 
-1. what/where is the implementation of fork in assembly?
-1. what/where is the implementation of fork in C?
+1. What/where is the implementation of fork in assembly?
+1. What/where is the implementation of fork in C?
 
 TIPS:
 * Use the magical `.asm` files
