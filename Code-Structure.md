@@ -6,8 +6,9 @@ Miscellaneous utilities and files for compilation and development
 * [mkfs.c](https://github.com/ranl/xv6-public/blob/master/mkfs.c) - a standard C program to create the xv6 file system image (not used within xv6 as a user-mode program)
 
 # User-Mode
+
 ## Libraries
-user-mode libraries which are accessible for xv6 user-mode applications.
+User-mode libraries which are accessible for xv6 user-mode applications.
 * [ulib.c](https://github.com/ranl/xv6-public/blob/master/ulib.c) - misc user-mode functions
 * [umalloc.c](https://github.com/ranl/xv6-public/blob/master/umalloc.c) - `malloc()` implementation
 * [user.h](https://github.com/ranl/xv6-public/blob/master/user.h) - user-mode functions definitions (syscalls & libraries)
@@ -17,7 +18,7 @@ user-mode libraries which are accessible for xv6 user-mode applications.
 * [fcntl.h](https://github.com/ranl/xv6-public/blob/master/fcntl.h) - files permission macros
 
 ## Programs
-user-mode application which are being compiled into the filesystem of the xv6 system. when you launch xv6 these programs will be available, execute `ls` to see them. you can get a quick list of them by looking at the [Makefile](https://github.com/ranl/xv6-public/blob/master/Makefile#L159).
+User-mode application which are being compiled into the filesystem of the xv6 system. when you launch xv6 these programs will be available, execute `ls` to see them. you can get a quick list of them by looking at the [Makefile](https://github.com/ranl/xv6-public/blob/master/Makefile#L159).
 * [cat.c](https://github.com/ranl/xv6-public/blob/master/cat.c)
 * [echo.c](https://github.com/ranl/xv6-public/blob/master/echo.c)
 * [forktest.c](https://github.com/ranl/xv6-public/blob/master/forktest.c)
