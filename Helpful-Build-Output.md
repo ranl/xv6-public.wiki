@@ -20,7 +20,8 @@ vim cat.sym
 objdump -x cat.o|less
 ```
 
-# Try Yourself
+# Try It Yourself
 
 1. Can you figure out which address will the `read()` syscall will be located?
 1. Which functions will call the `write()` system call directly?
+1. How many symbols do we have in the symbol table?
