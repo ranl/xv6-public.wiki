@@ -1,5 +1,3 @@
-# Hello World
-
 To get a bit more familiar with xv6 let's implement our own first user-mode program.
 As tradition mandates we will implement a program that will echo the string "hello world" to the terminal!
 
