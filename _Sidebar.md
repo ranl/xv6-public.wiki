@@ -3,7 +3,7 @@
 1. [Helpful Build Output](https://github.com/ranl/xv6-public/wiki/Helpful-Build-Output)
 1. [The Codebase](https://github.com/ranl/xv6-public/wiki/Code-Structure)
 1. [User Program](https://github.com/ranl/xv6-public/wiki/User-Program)
-1. [sys_hello_world()](https://github.com/ranl/xv6-public/wiki/sys_hello_world()) - TBD
+1. [sys_hello_world()](https://github.com/ranl/xv6-public/wiki/sys_hello_world())
 1. [Bugs And Questions](https://github.com/ranl/xv6-public/wiki/Bugs-And-Questions)
 1. [Adding Arguments](https://github.com/ranl/xv6-public/wiki/Adding-Arguments)
 
