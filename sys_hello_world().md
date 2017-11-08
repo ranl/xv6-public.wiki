@@ -6,34 +6,34 @@
 * [sysproc.c](https://github.com/ranl/xv6-public/blob/master/sysproc.c) - processes-related syscalls
 
 # Let's Do This!
-## 1. implement the syscall in the kernel
 
-1. the syscall should be implemented somewhere in the kernel, look through the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124) and find a file that contains one of the syscalls there. it doesn't really matter which, just pick a file. for example `sysproc.c`.
-1. then implement the `sys_hello_world` function, which will print the "hello world" string.
-1. run xv6 to see the code is able to compile.
+## 1. Implement the syscall in the kernel
+1. The syscall should be implemented somewhere in the kernel, look through the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124) and find a file that contains one of the syscalls there. it doesn't really matter which, just pick a file. for example `sysproc.c`.
+1. Then implement the `sys_hello_world` function, which will print the "hello world" string.
+1. Run xv6 to see the code is able to compile.
 
-## 2. allocate an identifier to the new syscall
-when the user ask for a syscall it actually request it's identifier, then the kernel knows which function to call based on the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124).
+## 2. Allocate an identifier to the new syscall
+When the user ask for a syscall it actually request it's identifier, then the kernel knows which function to call based on the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124).
 
-1. allocate a new identifier to `sys_hello_world`
-1. add the mapping in the syscall mapping table
+1. Allocate a new identifier to `sys_hello_world`
+1. Add the mapping in the syscall mapping table
 
-## 3. implement the syscall in user-mode
-until now we worked on the kernel side of things, now let's provide the `hello_world()` function to the user so it could actually use it. in order to to that let's clean our repo from the build output by running `make clean` first and then try to see how `fork` is implemented and do the same for `hello_world`:
+## 3. Implement the syscall in user-mode
+Until now we worked on the kernel side of things, now let's provide the `hello_world()` function to the user so it could actually use it. in order to to that let's clean our repo from the build output by running `make clean` first and then try to see how `fork` is implemented and do the same for `hello_world`:
 
-1. compile the `ls` user-mode application by running `make clean && make _cat`
-1. now we can look at the `cat` assembly code by looking at the `cat.asm` file
-1. in `cat.asm` look for the `fork` syscall and look at it's implementation and try to answer the following questions:
-  1. what/where is the implementation of `fork` in C ?
-  1. what/where is the implementation of `fork` in assembly ?
-1. after you answered the questions below you should know how to implement the `hello_world()` syscall
+1. Compile the `cat` user-mode application by running `make clean && make _cat`
+1. Now we can look at the `cat` assembly code by looking at the `cat.asm` file
+1. In `cat.asm` look for the `fork` syscall and look at it's implementation and try to answer the following questions:
+  1. What/where is the implementation of `fork` in C ?
+  1. What/where is the implementation of `fork` in assembly ?
+1. After you answered the questions below you should know how to implement the `hello_world()` syscall
 
-once you implemented the new syscall in user-mode try again to run xv6 and to see that you don't have any problems
+Once you implemented the new syscall in user-mode try again to run xv6 and to see that you don't have any problems
 
-## 4. create a user-mode application to use `hello_world()`
-now that the syscall is available to the user let's use it by writing our own little xv6 app:
+## 4. Create a user-mode application to use `hello_world()`
+Now that the syscall is available to the user let's use it by writing our own little xv6 app:
 
-1. create a new file named `hello_world.c`
-1. create a trivial `main()` function that uses `hello_world()` (look at the other [user-mode apps](Code-Structure#user-mode) to get all the `include`s properly)
-1. add the new app into the Makefile
-1. run xv6 and test your app
+1. Create a new file named `hello_world.c`
+1. Create a trivial `main()` function that uses `hello_world()` (look at the other [user-mode apps](Code-Structure#user-mode) to get all the `include`s properly)
+1. Add the new app into the Makefile
+1. Run xv6 and test your app
