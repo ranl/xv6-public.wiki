@@ -38,6 +38,6 @@ Compile and run xv6 by executing `make qemu-nox` and test your hello_world progr
 1. what/where is the implementation of fork in assembly?
 1. what/where is the implementation of fork in C?
 
-TIP:
+TIPS:
 * Use the magical `.asm` files
 * What `user.h` has to do with this...
