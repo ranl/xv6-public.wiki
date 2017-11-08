@@ -21,3 +21,15 @@ main(int argc, char *argv[])
 
 EOF
 ```
+
+Add the new application to the `Makefile` (If you are not sure how to do this try to grep for `cat` and see how it's defined)
+
+run `make` to see if you get any compilation errors
+
+### 2. print hello world
+
+Use [printf](https://www.tutorialspoint.com/c_standard_library/c_function_printf.htm) in order to print the `hello wolrd` string. (do not include `<stdio.h>`, this will not work...)
+
+### 3. run it
+
+Compile and run xv6 by executing `make qemu-nox-gdb` and test your hello_world program
