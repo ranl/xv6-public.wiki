@@ -30,10 +30,6 @@ Until now we worked on the kernel side of things, now let's provide the `hello_w
 
 Once you implemented the new syscall in user-mode try again to run xv6 and to see that you don't have any problems
 
-## 4. Create a user-mode application to use `hello_world()`
-Now that the syscall is available to the user let's use it by writing our own little xv6 app:
-
-1. Create a new file named `hello_world.c`
-1. Create a trivial `main()` function that uses `hello_world()` (look at the other [user-mode apps](Code-Structure#user-mode) to get all the `include`s properly)
-1. Add the new app into the Makefile
-1. Run xv6 and test your app
+## 4. Use `hello_world()` in user-mode
+Now that the syscall is available to the user let's use it in our amazing user program [`hello_wolrd.c`](https://github.com/ranl/xv6-public/wiki/User-Program).
+In `hello_wolrd.c` remove the `printf()` statement by calling the `hello_world()`, then build and run xv6 to see if it works.
