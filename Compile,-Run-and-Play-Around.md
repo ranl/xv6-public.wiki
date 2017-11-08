@@ -1,24 +1,31 @@
+### make the kernel
+```
+# count the files in the repo
+ls -l | wc -l
+make
+# see how many new files were created
+ls -l | wc -l
+# reset the repo back
+make clean
+```
+
 ### make the kernel and launch the qemu emulator
 ```
 make qemu-nox
-# while in the qemu emulator you can exit by hitting <control a+x>
-```
-
-### Try to see which command you have available
-```
-# inside xv6
+# In the emulator poke around a bit
 ls
 echo shalom
+# while in the qemu emulator you can exit by hitting <ctrl a+x>
 ```
 
 ### run xv6 with gdb
 ```
-# open a terminal and run the command below to laucnh xv6
+# open a terminal and run the command below to launch xv6
 make qemu-nox-gdb
 # open another terminal and launch gdb from the xv6 directory
 cd ~/xv6-public
 gdb
-# setup a break point at the `fork()` system call
+# setup a breakpoint at the `fork()` system call
 (gdb) break sysproc.c:13
 # type `c` in order to continue execution
 (gdb) c
