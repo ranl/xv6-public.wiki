@@ -6,3 +6,15 @@ Notice that (almost) for each target in the Makefile we produce the following:
 1. `.o` - is the compiled pre-linked file
 
 While now this might look not important, it could be very helpful in the future so keep it in mind.
+
+# Take A Look At The Files
+
+```
+# Compile the cat user mode program
+make _cat
+# poke around and see all the files that were generated
+ls cat*
+vim cat.asm
+vim cat.d
+vim cat.sym
+objdump -x cat.o|less
