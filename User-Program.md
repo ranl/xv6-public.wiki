@@ -41,3 +41,4 @@ Compile and run xv6 by executing `make qemu-nox` and test your hello_world progr
 TIPS:
 * Use the magical `.asm` files
 * What `user.h` has to do with this...
+* If you couldn't answer those questions no worries, we will cover them today
