@@ -15,7 +15,7 @@ void hello_world(char* str, int c);
 
 `hello_world` will receive from the user:
 * NULL-terminated string from the user `str`
-* An positive int `c`
+* A positive integer `c`
 
 `hello_world` will print `str` `c` times into the console.
 
