@@ -8,6 +8,7 @@ make qemu-nox
 ```
 # inside xv6
 ls
+echo shalom
 ```
 
 ### run xv6 with gdb
