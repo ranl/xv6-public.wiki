@@ -15,14 +15,14 @@ void hello_world(char* str, int c);
 
 `hello_world` will receive from the user:
 * NULL-terminated string from the user `str`
-* an positive int `c`
+* An positive int `c`
 
 `hello_world` will print `str` `c` times into the console.
 
 # Do It!
 
-1. implement the changes to the syscall
-   1. change `sys_hello_world()` to read the arguments like the `sys_open()` syscall is doing.
-   1. change the user.h prototype to match the new arguments
-1. change our `hello_world` user program to call the system call correctly
-1. run xv6 and test your changes
+1. Implement the changes to the syscall
+   1. Change `sys_hello_world()` to read the arguments like the `sys_open()` syscall is doing.
+   1. Change the user.h prototype to match the new arguments
+1. Change our `hello_world` user program to call the system call correctly
+1. Run xv6 and test your changes
