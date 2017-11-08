@@ -18,3 +18,9 @@ vim cat.asm
 vim cat.d
 vim cat.sym
 objdump -x cat.o|less
+```
+
+# Try Yourself
+
+1. Can you figure out which address will the `read()` syscall will be located?
+1. Which functions will call the `write()` system call directly?
