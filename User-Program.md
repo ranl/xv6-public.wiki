@@ -31,4 +31,4 @@ Use [printf](https://www.tutorialspoint.com/c_standard_library/c_function_printf
 
 ### 3. run it
 
-Compile and run xv6 by executing `make qemu-nox-gdb` and test your hello_world program
+Compile and run xv6 by executing `make qemu-nox` and test your hello_world program
