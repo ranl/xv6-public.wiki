@@ -19,7 +19,7 @@ When the user ask for a syscall it actually request it's identifier, then the ke
 1. Add the mapping in the syscall mapping table
 
 ## 3. Implement the syscall in user-mode
-Until now we worked on the kernel side of things, now let's provide the `hello_world()` function to the user so it could actually use it. in order to to that let's clean our repo from the build output by running `make clean` first and then try to see how `fork` is implemented and do the same for `hello_world`:
+Until now we worked on the kernel side of things, now let's provide the `hello_world()` function to the user so it could actually use it. in order to do that let's clean our repo from the build output by running `make clean` first and then try to see how `fork` is implemented and do the same for `hello_world`:
 
 1. Compile the `cat` user-mode application by running `make clean && make _cat`
 1. Now we can look at the `cat` assembly code by looking at the `cat.asm` file
