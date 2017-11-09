@@ -1,5 +1,6 @@
 ### Make the kernel
 ```
+make qemu-nox
 # count the files in the repo
 ls -l | wc -l
 make
