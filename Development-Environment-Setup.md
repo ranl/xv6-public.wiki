@@ -19,6 +19,12 @@ gdb_config="add-auto-load-safe-path $(realpath .gdbinit)"
 if ! grep -q "^${gdb_config}" ~/.gdbinit ; then echo ${gdb_config} >> ~/.gdbinit ; fi
 ```
 
+# Optional - setup bash aliases
+```
+alias xv6='make qemu-nox'
+alias xv6-debug='make qemu-nox-gdb'
+```
+
 # Sanity check
 ### validate that the tool chain is installed properly
 ```
