@@ -3,7 +3,7 @@ As tradition mandates we will implement a program that will echo the string "hel
 
 ### 1. `hello_world.c`
 
-Let create a template file with the common boilerplate
+Lets create a template file with the common boilerplate
 
 ```
 cat <<EOF > hello_world.c
@@ -33,7 +33,7 @@ Use [printf](https://www.tutorialspoint.com/c_standard_library/c_function_printf
 
 Compile and run xv6 by executing `make qemu-nox` and test your hello_world program
 
-### 4. Nonus questions
+### 4. Bonus questions
 
 1. What/where is the implementation of fork in assembly?
 1. What/where is the implementation of fork in C?
