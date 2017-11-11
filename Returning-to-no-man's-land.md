@@ -6,10 +6,10 @@ The prototype of the `main` function is `int main(int argc, char *argv[])`, but 
 
 This is strange don't you think? when come to think of it, if we return from main where will we return??
 
-### 1. try to return from main
+### 1. Try to return from main
 
 Change the `hello_world.c` program to `return 0` and remove the `exit()` function. compile xv6 and use run `hello_world`, what do you see?
 
-### 2. fix it...?
+### 2. Fix it...?
 
 Can you understand what is the problem and how to fix it? ;)
