@@ -8,7 +8,7 @@ This is strange don't you think? when come to think of it, if we return from mai
 
 ### 1. Try to return from main
 
-Change the `hello_world.c` program to `return 0` and remove the `exit()` function. compile xv6 and use run `hello_world`, what do you see?
+Change the `hello_world.c` program to `return 0` and remove the call to `exit()`. compile xv6 and use run `hello_world`, what do you see?
 
 ### 2. Fix it...?
 
