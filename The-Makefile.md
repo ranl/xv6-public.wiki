@@ -6,6 +6,6 @@ xv6 uses a good old `Makefile` in order to manage the build process. if it's bee
 1. the [bootblock](https://github.com/ranl/xv6-public/blob/master/Makefile#L94-L100)
 1. the [xv6 image](https://github.com/ranl/xv6-public/blob/master/Makefile#L84) which contains the kernel + bootblock
 
-in addition the Makefile provides [targets](https://github.com/ranl/xv6-public/blob/master/Makefile#L215-L233) to run xv6 using the [qemu](http://wiki.qemu.org/Main_Page) emulator.
+In addition the Makefile provides [targets](https://github.com/ranl/xv6-public/blob/master/Makefile#L215-L233) to run xv6 using the [qemu](http://wiki.qemu.org/Main_Page) emulator. but we will be using the `xv6` and `xv6-debug`.
 
-for more info you can see the [mit docs](https://pdos.csail.mit.edu/6.828/2014/labguide.html) or just look at the code =)
+For more info you can see the [mit docs](https://pdos.csail.mit.edu/6.828/2014/labguide.html) or just look at the code =)
