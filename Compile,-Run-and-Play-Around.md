@@ -56,7 +56,14 @@ WARNING: Image format was not specified for 'xv6.img' and probing guessed raw.
 # open another terminal and launch gdb from the xv6 directory
 cd ~/xv6-public
 gdb
-# now you are attached to xv6, let's setup a breakpoint at the `fork()` system call
+# now you are attached to xv6
+```
+
+### 3. Setup a breakpoint
+
+Let's setup a breakpoint at the [`fork()`](https://github.com/ranl/xv6-public/blob/master/sysproc.c#L13) system call.
+
+```
 (gdb) break sysproc.c:13
 Breakpoint 1 at 0x80106440: file sysproc.c, line 13.
 (gdb)
@@ -64,6 +71,8 @@ Breakpoint 1 at 0x80106440: file sysproc.c, line 13.
 (gdb) c
 Continuing.
 ```
+
+Looking at the xv6 terminal you should see output similar to this one:
 
 ```
 cpu1: starting
@@ -73,9 +82,40 @@ init: starting sh
 
 ```
 
+This means that xv6 is stopped, let's look at our gdb terminal. you should see something like:
+
 ```
-# run ls from the xv6 shell and see that execution had stopped
+[Switching to Thread 2]
+The target architecture is assumed to be i386
+=> 0x80106440 <sys_fork+6>:     call   0x80104738 <fork>
+
+Thread 2 hit Breakpoint 1, sys_fork () at sysproc.c:13
+13        return fork();
+(gdb)
+```
+
+Meaning that we cause the breakpoint! this is probably the first time `fork()` is being called, which is in order to execute the shell. Let's take a look at the stacktrace:
+
+```
 # run `bt` in gdb to view the stacktrace
 (gdb) bt
+#0  sys_fork () at sysproc.c:13
+#1  0x80105685 in syscall () at syscall.c:133
+#2  0x80106848 in trap (tf=0x8dffffb4) at trap.c:43
+#3  0x8010663a in alltraps () at trapasm.S:23
+#4  0x8dffffb4 in ?? ()
+Backtrace stopped: previous frame inner to this frame (corrupt stack?)
+(gdb)
 # for more gdb commands see the docs in https://sourceware.org/gdb/onlinedocs/gdb
+```
+
+We can see that indeed we caught the `fork()` system call in `sysproc.c:13`, which was called by [`syscall.c:133`](https://github.com/ranl/xv6-public/blob/master/syscall.c#L133) which was called by [`trap.c:43`](https://github.com/ranl/xv6-public/blob/master/trap.c#L43) which was called by [`trapasm.S:23`](https://github.com/ranl/xv6-public/blob/master/trapasm.S#L23). (mmm... who called `trapasm.S:23` ...?)
+
+```
+# If we want to can disable all the breakpoints
+(gdb) disable breakpoints
+# Or we can continue the execution again using the "c" command"
+(gdb) c
+Continuing.
+
 ```
