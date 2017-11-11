@@ -135,3 +135,5 @@ Again you will see that xv6 is stopped, go again to the gdb terminal and see the
 Continuing.
 
 ```
+
+Congrats! You can now compile, run and debug the xv6 kernel 👏👏👏 
