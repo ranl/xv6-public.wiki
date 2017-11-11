@@ -28,7 +28,7 @@ Run `make` to see if you get any compilation errors.
 
 ### 2. Print hello world
 
-Use [printf](https://www.tutorialspoint.com/c_standard_library/c_function_printf.htm) in order to print the `hello wolrd` string. (do not include `<stdio.h>`, this will not work...)
+Use our own implementation of [printf]https://github.com/ranl/xv6-public/blob/master/printf.c#L38-L40) in order to print the `hello wolrd` string. (this is not the same printf you are familiar from C. do not include `<stdio.h>`, this will not work...)
 
 ### 3. Run it
 
