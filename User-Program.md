@@ -6,6 +6,7 @@ As tradition mandates we will implement a program that will echo the string "hel
 Lets create a template file with the common boilerplate
 
 ```
+cd ~/xv6-public
 cat <<EOF > hello_world.c
 #include "types.h"
 #include "stat.h"
