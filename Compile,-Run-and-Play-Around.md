@@ -123,7 +123,7 @@ Continuing.
 
 ```
 
-And now let's try to run our our process, for example `ls`
+And now let's try to run our own process, for example `ls`
 
 ```
 # In the xv6 terminal type ls and enter
