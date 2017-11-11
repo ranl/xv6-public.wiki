@@ -32,7 +32,7 @@ Use [printf](https://www.tutorialspoint.com/c_standard_library/c_function_printf
 
 ### 3. Run it
 
-Compile and run xv6 by executing `make qemu-nox` and test your hello_world program
+Compile and run xv6 by executing `xv6` inside the ~/xv6-public` repo and test your `hello_world` program
 
 ### 4. Bonus questions
 
