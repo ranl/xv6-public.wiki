@@ -10,6 +10,7 @@
 ## 1. Implement the syscall in the kernel
 1. The syscall should be implemented somewhere in the kernel, look through the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124) and find a file that contains one of the syscalls there. it doesn't really matter which, just pick a file. for example `sysproc.c`.
 1. Then implement the `sys_hello_world` function, which will print the "hello world" string.
+1. In the kernel we don't have `printf`, but we do have [`cprintf()`](https://github.com/ranl/xv6-public/blob/master/console.c#L52-L54) which is a bit different.
 1. Run xv6 to see the code is able to compile.
 
 ## 2. Allocate an identifier to the new syscall
