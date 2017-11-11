@@ -26,15 +26,15 @@ Until now we worked on the kernel side of things, now let's provide the `hello_w
 1. Compile the `cat` user-mode application by running `make clean && make _cat`
 1. Now we can look at the `cat` assembly code by looking at the `cat.asm` file
 1. In `cat.asm` look for the `fork` syscall and look at it's implementation and try to answer the following questions:
-  1. What/where is the implementation of `fork` in C ?
-  1. What/where is the implementation of `fork` in assembly ?
+   1. What/where is the implementation of `fork` in C ?
+   1. What/where is the implementation of `fork` in assembly ?
 1. After you answered the questions below you should know how to implement the `hello_world()` syscall
 
 Once you implemented the new syscall in user-mode try again to run xv6 and to see that you don't have any problems
 
 ## 4. Use `hello_world()` in user-mode
 Now that the syscall is available to the user let's use it in our amazing user program [`hello_wolrd.c`](https://github.com/ranl/xv6-public/wiki/User-Program).
-In `hello_wolrd.c` remove the `printf()` statement by calling the `hello_world()`, then build and run xv6 to see if it works.
+In `hello_wolrd.c` remove the `printf()` statement by calling the `hello_world()` syscall, then build and run xv6 to see if it works.
 
 ## 5. Bugs And Questions
 
