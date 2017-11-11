@@ -1,8 +1,6 @@
 ### Make the kernel
 ```
 cd ~/xv6-public
-# compile and run xv6
-xv6
 # count the files in the repo
 ls -l | wc -l
 make
