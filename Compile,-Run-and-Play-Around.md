@@ -66,9 +66,14 @@ Let's setup a breakpoint at the [`fork()`](https://github.com/ranl/xv6-public/bl
 (gdb) break sysproc.c:13
 Breakpoint 1 at 0x80106440: file sysproc.c, line 13.
 (gdb)
-# and let's continue the xv6 execution using the "c" command
+```
+
+And continue the xv6 execution using the "c" command
+
+```
 (gdb) c
 Continuing.
+
 ```
 
 Looking at the xv6 terminal you should see output similar to this one:
@@ -93,7 +98,7 @@ Thread 2 hit Breakpoint 1, sys_fork () at sysproc.c:13
 (gdb)
 ```
 
-Meaning that we hit the breakpoint! this is probably the first time `fork()` is being called, which is in order to execute the shell. Let's take a look at the stacktrace:
+Meaning that we hit the breakpoint! this is the first time `fork()` is being called, which is in order to execute the shell. Let's take a look at the stacktrace:
 
 ```
 # run `bt` in gdb to view the stacktrace
