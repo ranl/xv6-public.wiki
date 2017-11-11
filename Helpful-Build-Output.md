@@ -11,6 +11,7 @@ While now this might look not important, it could be very helpful in the future 
 
 ```
 # Compile the cat user mode program
+cd ~/xv6-public
 make _cat
 # poke around and see all the files that were generated
 ls cat*
