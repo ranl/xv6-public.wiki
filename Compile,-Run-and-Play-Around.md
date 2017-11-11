@@ -30,10 +30,9 @@ In this section we will run `xv6` with our beloved debugger `gdb`. this will all
 cd ~/xv6-public
 # compile and run xv6 with gdb support
 xv6-debug
-# Once you ran xv6 as above you won't get prompted and xv6 will wait for a debugger to attach
 ```
 
-You should see something like
+Once you ran xv6 as above you won't get prompted and xv6 will wait for a debugger to attach, you should see something like
 
 ```
 ...
