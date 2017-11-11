@@ -1,5 +1,6 @@
 ### Make the kernel
 ```
+cd ~/xv6-public
 make qemu-nox
 # count the files in the repo
 ls -l | wc -l
@@ -12,6 +13,7 @@ make clean
 
 ### Make the kernel and launch the qemu emulator
 ```
+cd ~/xv6-public
 make qemu-nox
 # In the emulator poke around a bit
 ls
@@ -22,7 +24,9 @@ echo shalom
 ### Run xv6 with gdb
 ```
 # open a terminal and run the command below to launch xv6
+cd ~/xv6-public
 make qemu-nox-gdb
+
 # open another terminal and launch gdb from the xv6 directory
 cd ~/xv6-public
 gdb
