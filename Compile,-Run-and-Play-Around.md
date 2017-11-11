@@ -22,19 +22,58 @@ echo shalom
 ```
 
 ### Run xv6 with gdb
+In this section we will run `xv6` with our beloved debugger `gdb`. this will allow us to add breakpoints and debug our kernel when needed.
+
+### 1. Run xv6 in debug mode
 ```
 # open a terminal and run the command below to launch xv6
 cd ~/xv6-public
 # compile and run xv6 with gdb support
 xv6-debug
+# Once you ran xv6 as above you won't get prompted and xv6 will wait for a debugger to attach
+```
 
+You should see something like
+
+```
+...
+...
+166704 bytes (167 kB, 163 KiB) copied, 0.000563463 s, 296 MB/s
+sed "s/localhost:1234/localhost:26000/" < .gdbinit.tmpl > .gdbinit
+*** Now run 'gdb'.
+qemu-system-i386 -nographic -hdb fs.img xv6.img -smp 2 -m 512  -S -gdb tcp::26000
+WARNING: Image format was not specified for 'fs.img' and probing guessed raw.
+         Automatically detecting the format is dangerous for raw images, write operations on block 0 will be restricted.
+         Specify the 'raw' format explicitly to remove the restrictions.
+WARNING: Image format was not specified for 'xv6.img' and probing guessed raw.
+         Automatically detecting the format is dangerous for raw images, write operations on block 0 will be restricted.
+         Specify the 'raw' format explicitly to remove the restrictions.
+
+```
+
+### 2. Run gdb to attach to xv6
+```
 # open another terminal and launch gdb from the xv6 directory
 cd ~/xv6-public
 gdb
-# setup a breakpoint at the `fork()` system call
+# now you are attached to xv6, let's setup a breakpoint at the `fork()` system call
 (gdb) break sysproc.c:13
-# type `c` in order to continue execution
+Breakpoint 1 at 0x80106440: file sysproc.c, line 13.
+(gdb)
+# and let's continue the xv6 execution using the "c" command
 (gdb) c
+Continuing.
+```
+
+```
+cpu1: starting
+cpu0: starting
+reak sysproc.c:13sb: size 1000 nblocks 941 ninodes 200 nlog 30 logstart 2 inodestart 32 bmap start 58
+init: starting sh
+
+```
+
+```
 # run ls from the xv6 shell and see that execution had stopped
 # run `bt` in gdb to view the stacktrace
 (gdb) bt
