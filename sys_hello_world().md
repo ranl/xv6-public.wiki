@@ -38,6 +38,6 @@ Once you implemented the new syscall in user-mode try again to run xv6 and to se
 Now that the syscall is available to the user let's use it in our amazing user program [`hello_wolrd.c`](https://github.com/ranl/xv6-public/wiki/User-Program).
 In `hello_wolrd.c` remove the `printf()` statement by calling the `hello_world()` syscall, then build and run xv6 to see if it works.
 
-## 5. Bugs And Questions
+## 5. Next
 
-If you are done go ahead over the [7. Bugs And Questions](https://github.com/ranl/xv6-public/wiki/Bugs-And-Questions) section and see if you can answer them!
+If you are done go ahead over the [7. Why `alltraps`?](https://github.com/ranl/xv6-public/wiki/Why-alltraps%3F) section and see if you can answer the question there.
