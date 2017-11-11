@@ -16,8 +16,8 @@ cd ~/xv6-public
 # compile and run xv6
 xv6
 # In the emulator poke around a bit
-ls
-echo shalom
+xv6 $ ls
+xv6 $ echo shalom
 # while in the qemu emulator you can exit by hitting <ctrl a+x>
 ```
 
