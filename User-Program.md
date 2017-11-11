@@ -37,6 +37,6 @@ Compile and run xv6 by executing `xv6` inside the `~/xv6-public` repo and test y
 ### 4. Bonus questions
 
 1. Look at the magical `hello_world.asm` file, can you identify the `fork()` user-mode implementation?
-1. What the `user.h` has to do with this? Is `fork()` implemented in C or asm? :confused:
+1. What do the `user.h` has to do with this? Is `fork()` implemented in C or asm? :confused:
 
 If you couldn't answer those questions no worries, we will cover them today
