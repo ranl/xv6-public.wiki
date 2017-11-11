@@ -4,7 +4,7 @@
 1. [The Codebase](https://github.com/ranl/xv6-public/wiki/Code-Structure)
 1. [User Program](https://github.com/ranl/xv6-public/wiki/User-Program)
 1. [sys_hello_world()](https://github.com/ranl/xv6-public/wiki/sys_hello_world())
-1. [Follow Up Questions](https://github.com/ranl/xv6-public/wiki/Follow-Up-Questions)
+1. [Why alltraps?](https://github.com/ranl/xv6-public/wiki/Why-alltraps%3F)
 1. [Adding Arguments](https://github.com/ranl/xv6-public/wiki/Adding-Arguments)
 1. [Returning To No Man's Land](https://github.com/ranl/xv6-public/wiki/Returning-to-no-man's-land)
 
