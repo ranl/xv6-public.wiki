@@ -8,8 +8,8 @@
 # Let's Do This!
 
 ## 1. Implement the syscall in the kernel
-1. The syscall should be implemented somewhere in the kernel, look through the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124) and find a file that contains one of the syscalls there. it doesn't really matter which, just pick a file. for example `sysproc.c`.
-1. Then implement the `sys_hello_world` function, which will print the "hello world" string.
+1. In order for the syscall to be executed properly it needs to have the following prototype `void sys_hello_world()`. this is because it will need to be added to the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124).
+1. Then implement the `sys_hello_world` function, which will print the "hello world" string in the `sysproc.c` file.
 1. In the kernel we don't have `printf`, but we do have [`cprintf()`](https://github.com/ranl/xv6-public/blob/master/console.c#L52-L54) which is a bit different.
 1. Run xv6 to see the code is able to compile.
 
@@ -17,7 +17,7 @@
 When the user ask for a syscall it actually request it's identifier, then the kernel knows which function to call based on the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124).
 
 1. Allocate a new identifier to `sys_hello_world`
-1. Add the mapping in the syscall mapping table
+1. Add the mapping in the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124)
 
 ## 3. Implement the syscall in user-mode
 Until now we worked on the kernel side of things, now let's provide the `hello_world()` function to the user so it could actually use it. in order to do that let's clean our repo from the build output by running `make clean` first and then try to see how `fork` is implemented and do the same for `hello_world`:
