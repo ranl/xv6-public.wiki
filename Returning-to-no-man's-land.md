@@ -12,4 +12,4 @@ Change the `hello_world.c` program to `return 0` and remove the call to `exit()`
 
 ### 2. Fix it...?
 
-Can you understand what is the problem and how to fix it? ;)
+Can you understand what is the problem and how to fix it? 😉 
