@@ -28,18 +28,15 @@ Run `make` to see if you get any compilation errors.
 
 ### 2. Print hello world
 
-Use our own implementation of [printf]https://github.com/ranl/xv6-public/blob/master/printf.c#L38-L40) in order to print the `hello wolrd` string. (this is not the same printf you are familiar from C. do not include `<stdio.h>`, this will not work...)
+Use our own implementation of [printf](https://github.com/ranl/xv6-public/blob/master/printf.c#L38-L40) in order to print the `"hello wolrd\n"` string. (this is not the same printf you are familiar from C. do not include `<stdio.h>`, this will not work...)
 
 ### 3. Run it
 
-Compile and run xv6 by executing `xv6` inside the ~/xv6-public` repo and test your `hello_world` program
+Compile and run xv6 by executing `xv6` inside the `~/xv6-public` repo and test your `hello_world` program
 
 ### 4. Bonus questions
 
-1. What/where is the implementation of fork in assembly?
-1. What/where is the implementation of fork in C?
+1. Look at the magical `hello_world.asm` file, can you identify the `fork()` user-mode implementation?
+1. What the `user.h` has to do with this? Is `fork()` implemented in C or asm? :confused:
 
-TIPS:
-* Use the magical `hello_world.asm` files
-* What `user.h` has to do with this...
-* If you couldn't answer those questions no worries, we will cover them today
+If you couldn't answer those questions no worries, we will cover them today
