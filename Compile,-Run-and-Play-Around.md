@@ -32,7 +32,7 @@ cd ~/xv6-public
 xv6-debug
 ```
 
-Once you ran xv6 as above you won't get prompted and xv6 will wait for a debugger to attach, you should see something like
+Once you ran xv6 as above you won't get prompted and xv6 will wait for a debugger to attach, you should see something like:
 
 ```
 ...
@@ -93,7 +93,7 @@ Thread 2 hit Breakpoint 1, sys_fork () at sysproc.c:13
 (gdb)
 ```
 
-Meaning that we cause the breakpoint! this is probably the first time `fork()` is being called, which is in order to execute the shell. Let's take a look at the stacktrace:
+Meaning that we hit the breakpoint! this is probably the first time `fork()` is being called, which is in order to execute the shell. Let's take a look at the stacktrace:
 
 ```
 # run `bt` in gdb to view the stacktrace
@@ -110,8 +110,25 @@ Backtrace stopped: previous frame inner to this frame (corrupt stack?)
 
 We can see that indeed we caught the `fork()` system call in `sysproc.c:13`, which was called by [`syscall.c:133`](https://github.com/ranl/xv6-public/blob/master/syscall.c#L133) which was called by [`trap.c:43`](https://github.com/ranl/xv6-public/blob/master/trap.c#L43) which was called by [`trapasm.S:23`](https://github.com/ranl/xv6-public/blob/master/trapasm.S#L23). (mmm... who called `trapasm.S:23` ...?)
 
+Let's continue the execution to get our shell
+
 ```
-# If we want to can disable all the breakpoints
+(gdb) c
+Continuing.
+
+```
+
+And now let's try to run our our process, for example `ls`
+
+```
+# In the xv6 terminal type ls and enter
+xv6 $ ls
+```
+
+Again you will see that xv6 is stopped, go again to the gdb terminal and see the stacktrace. it will be the same one =)
+
+```
+# If we want to disable all the breakpoints we can use the "disable breakpoints"
 (gdb) disable breakpoints
 # Or we can continue the execution again using the "c" command"
 (gdb) c
