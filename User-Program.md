@@ -16,7 +16,7 @@ int
 main(int argc, char *argv[])
 {
   // YOUR CODE WILL GO HERE
-  return 0;
+  exit();
 }
 
 EOF
