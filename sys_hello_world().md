@@ -30,6 +30,8 @@ Until now we worked on the kernel side of things, now let's provide the `hello_w
    1. What/where is the implementation of `fork` in assembly ?
 1. After you answered the questions below you should know how to implement the `hello_world()` syscall
 
+TIPS: If you are lost look at the [important-files](https://github.com/ranl/xv6-public/wiki/sys_hello_world()#important-files) section above.
+
 Once you implemented the new syscall in user-mode try again to run xv6 and to see that you don't have any problems
 
 ## 4. Use `hello_world()` in user-mode
