@@ -1,3 +1,3 @@
 # System Calls Workshop
 
-[[panic.jpg]]
+[[meme.png]]
