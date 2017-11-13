@@ -53,10 +53,35 @@ WARNING: Image format was not specified for 'xv6.img' and probing guessed raw.
 ### 2. Run gdb to attach to xv6
 ```
 # open another terminal and launch gdb from the xv6 directory
-cd ~/xv6-public
-gdb
-# now you are attached to xv6
+$ cd xv6-public/                                                                                                                                
+$ gdb                                                                                                                                
+GNU gdb (Ubuntu 7.11.1-0ubuntu1~16.5) 7.11.1                                                                                                                            
+Copyright (C) 2016 Free Software Foundation, Inc.                                                                                                                       
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>                                                                                           
+This is free software: you are free to change and redistribute it.                                                                                                      
+There is NO WARRANTY, to the extent permitted by law.  Type "show copying"                                                                                              
+and "show warranty" for details.                                                                                                                                        
+This GDB was configured as "x86_64-linux-gnu".                                                                                                                          
+Type "show configuration" for configuration details.                                                                                                                    
+For bug reporting instructions, please see:                                                                                                                             
+<http://www.gnu.org/software/gdb/bugs/>.                                                                                                                                
+Find the GDB manual and other documentation resources online at:                                                                                                        
+<http://www.gnu.org/software/gdb/documentation/>.                                                                                                                       
+For help, type "help".                                                                                                                                                  
+Type "apropos word" to search for commands related to "word".                                                                                                           
++ target remote localhost:26000                                                                                                                                         
+warning: A handler for the OS ABI "GNU/Linux" is not built into this configuration                                                                                      
+of GDB.  Attempting to continue with the default i8086 settings.                                                                                                        
+                                                                                                                                                                        
+The target architecture is assumed to be i8086                                                                                                                          
+[f000:fff0]    0xffff0: ljmp   $0xf000,$0xe05b                                                                                                                          
+0x0000fff0 in ?? ()                                                                                                                                                     
++ symbol-file kernel                                                                                                                                                    
+(gdb)   
 ```
+
+Now you are attached to xv6!
+
 
 ### 3. Setup a breakpoint
 
