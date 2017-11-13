@@ -26,6 +26,12 @@ Add the new application to the `Makefile` (If you are not sure how to do this tr
 
 Run `make` to see if you get any compilation errors.
 
+```
+ubuntu@ip-172-31-17-76:~/xv6-public$ file hello_world.o                                                                                                                 
+hello_world.o: ELF 32-bit LSB relocatable, Intel 80386, version 1 (SYSV), not stripped                                                                                  
+ubuntu@ip-172-31-17-76:~/xv6-public$
+```
+
 ### 2. Print hello world
 
 Use our own implementation of [printf](https://github.com/ranl/xv6-public/blob/master/printf.c#L38-L40) in order to print the `"hello wolrd\n"` string. (this is not the same printf you are familiar from C. do not include `<stdio.h>`, this will not work...)
