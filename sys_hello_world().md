@@ -14,7 +14,7 @@
 1. Run xv6 to see the code is able to compile.
 
 ## 2. Allocate an identifier to the new syscall
-When the user ask for a syscall it actually request it's identifier, then the kernel knows which function to call based on the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124).
+When the user asks for a syscall it actually requests its identifier, then the kernel knows which function to call based on the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124).
 
 1. Allocate a new identifier to `sys_hello_world`
 1. Add the mapping in the [syscall mapping table](https://github.com/ranl/xv6-public/blob/master/syscall.c#L102-L124)
